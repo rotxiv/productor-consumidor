@@ -1,0 +1,36 @@
+# Compilación
+bin/
+*.class
+*.jar
+*.war
+
+# IDE - Eclipse
+.settings/
+.classpath
+.project
+*.launch
+
+# IDE - VS Code
+.vscode/
+*.code-workspace
+
+# IDE - IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# IDE - NetBeans
+nbproject/
+.nb-gradle/
+
+# Archivos temporales y de backup
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Sistema operativo
+.gitkeep
